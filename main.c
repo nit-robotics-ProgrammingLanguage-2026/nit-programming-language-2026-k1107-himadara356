@@ -19,11 +19,11 @@ int main(void)
     /* TODO: 0 <= idx && idx < size なら %02x で出力、範囲外なら NG を出力 */
     if (0 <= idx && idx < size)
     {
-       printf("%.2x" buf[idx]
+       printf("%.2x" buf[idx]);
     }
     else
     {
-        printf("NG")
+        printf("NG");
     }
 
     return 0;
